@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=560&height=70&lines=%E2%96%9A+artin.dev;Hi%2C+I'm+Artin+Amiri;Web+Developer+%C2%B7+Mashhad%2C+Iran;I+build+websites%2C+web+apps+and+APIs;end+to+end." alt="Typing intro" />
+<img src="assets/banner.svg" alt="Artin Amiri — Web Developer" width="100%" />
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,postgres,docker,git&theme=dark" alt="Tech marquee">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&height=45&lines=%E2%96%9A+artin.dev;Hi%2C+I'm+Artin+Amiri;Web+Developer+%C2%B7+Mashhad%2C+Iran;I+build+websites%2C+web+apps+and+APIs;end+to+end." alt="Typing intro" />
 
 <br><br>
 
@@ -86,12 +86,12 @@ Web developer with software and hardware roots. I started experimenting with dev
 
 ## `// experience.md`
 
-| | | |
-|---|---|---|
-| **2025 — Present** | **Software & Frontend Developer** | *Mashhad · On-site / Remote* |
-| | Web development with Next.js & React across 20+ projects, with an active focus on backend and databases. | `Next.js` `TypeScript` `React` `Backend` `Databases` |
-| **2024 — 2025** | **Computer Hardware Specialist** | *Mashhad · On-site* |
-| | Hardware diagnostics, custom PC assembly, component upgrades, and IT system support. | `Diagnostics` `PC Assembly` `IT Support` |
+| | | | |
+|---|---|---|---|
+| **2025 — Present** | **Software & Frontend Developer** | *Mashhad · On-site / Remote* | |
+| | Web development with Next.js & React across 20+ projects, with an active focus on backend and databases. | `Next.js` `TypeScript` `React` `Backend` `Databases` | |
+| **2024 — 2025** | **Computer Hardware Specialist** | *Mashhad · On-site* | |
+| | Hardware diagnostics, custom PC assembly, component upgrades, and IT system support. | `Diagnostics` `PC Assembly` `IT Support` | |
 
 ---
 
@@ -183,8 +183,10 @@ $ ci run portfolio.yml                          →  ALL STAGES PASSED
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Artin990&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F472B6&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" width="49%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Artin990&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top languages" width="49%">
+<img src="https://github-readme-stats.vercel.app/api?username=Artin990&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F472B6&text_color=C9D1D9&rank_icon=github&border_radius=12" alt="GitHub stats" width="49%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Artin990&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&border_radius=12" alt="Top languages" width="49%">
+
+<img src="https://streak-stats.demolab.com?user=Artin990&hide_border=true&background=0D1117&border_radius=12&ring=38BDF8&fire=F472B6&currStreakNum=C9D1D9&currStreakLabel=38BDF8&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E" alt="GitHub streak" width="60%">
 
 <img src="https://github-profile-trophy.vercel.app/?username=Artin990&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies" width="95%">
 
@@ -200,9 +202,9 @@ $ ci run portfolio.yml                          →  ALL STAGES PASSED
 
 Open for freelance projects and full-time roles · Mashhad, Iran (UTC+3:30)
 
-<a href="https://github.com/Artin990"><img src="https://img.shields.io/badge/GitHub-Artin990-181717?style=social&logo=github" alt="GitHub"></a>
-<a href="https://www.reddit.com/user/ArTiN08/"><img src="https://img.shields.io/badge/Reddit-ArTiN08-FF4500?style=social&logo=reddit" alt="Reddit"></a>
-<a href="https://artin-amiri.vercel.app"><img src="https://img.shields.io/badge/artin.dev-visit-0EA5E9?style=social&logo=vercel" alt="Website"></a>
+<a href="https://github.com/Artin990"><img src="https://img.shields.io/badge/GitHub-Artin990-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.reddit.com/user/ArTiN08/"><img src="https://img.shields.io/badge/Reddit-ArTiN08-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"></a>
+<a href="https://artin-amiri.vercel.app"><img src="https://img.shields.io/badge/artin.dev-visit-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Website"></a>
 
 <br>
 
