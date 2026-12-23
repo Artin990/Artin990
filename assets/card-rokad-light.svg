@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="168" viewBox="0 0 580 168" fill="none" role="img" aria-label="Rokad Platform — EDU PLATFORM · ERP (light)">
+  <title>Rokad Platform</title>
+  <rect width="580" height="168" fill="#aeaeac"/>
+  <rect x="0.75" y="0.75" width="578.5" height="166.5" stroke="#888885" stroke-width="1.5"/>
+  <!-- cobalt top-left accent strip -->
+  <rect x="0" y="0" width="4" height="168" fill="#133dfb"/>
+
+  <!-- animated viewfinder corners on right icon box -->
+  <rect x="24" y="24" width="68" height="68" fill="#a4a4a2"/>
+  <g stroke="#0d0d0d" stroke-width="1.2" fill="none">
+    <path d="M24 34 V24 H34"/>
+    <path d="M82 24 H92 V34"/>
+    <path d="M24 82 V92 H34"/>
+    <path d="M82 92 H92 V82"/>
+  </g>
+  <!-- custom animated icon per project -->
+  <g transform="translate(36 36)">
+    
+      <line x1="22" y1="8" x2="8" y2="34" stroke="#888885" stroke-width="1.5"/>
+      <line x1="22" y1="8" x2="36" y2="34" stroke="#888885" stroke-width="1.5"/>
+      <line x1="8" y1="34" x2="36" y2="34" stroke="#888885" stroke-width="1.5"/>
+      <circle cx="22" cy="8" r="5" fill="#133dfb">
+        <animate attributeName="r" values="4.5;6.5;4.5" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="8" cy="34" r="4.5" fill="#0d0d0d"/>
+      <circle cx="36" cy="34" r="4.5" fill="#0d0d0d"/>
+  </g>
+
+  <!-- title + category -->
+  <text x="112" y="42" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="-0.025em" fill="#0d0d0d">Rokad Platform</text>
+  <text x="112" y="62" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.06em" fill="#133dfb">EDU PLATFORM · ERP</text>
+  <text x="112" y="84" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#222220">Multi-tenant School ERP &amp; LMS for grading,</text>
+  <text x="112" y="102" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#222220">scheduling and attendance tracking.</text>
+
+  <!-- bottom bar: stack + clickable arrow tile -->
+  <line x1="24" y1="120" x2="556" y2="120" stroke="#888885" stroke-width="1"/>
+  <text x="24" y="148" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.05em" fill="#0d0d0d">REACT · ZUSTAND · REST</text>
+  <text x="512" y="148" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.05em" fill="#222220">PLATFORM.ROKADSCHOOL.IR</text>
+  <rect x="526" y="130" width="30" height="28" fill="#133dfb"/>
+  <g stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linecap="square">
+    <animateTransform attributeName="transform" type="translate" values="0 0;1.5 -1.5;0 0" dur="2.2s" repeatCount="indefinite"/>
+    <path d="M536 149 L546 139 M538 139 H546 V147"/>
+  </g>
+</svg>

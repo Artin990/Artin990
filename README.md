@@ -2,19 +2,25 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" alt="Artin Amiri — Web Developer, Mashhad, Iran" width="100%">
+  <img src="assets/hero-dark.svg" alt="Artin Amiri — Web Developer" width="100%">
 </picture>
 </a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/marquee-light.svg">
+  <img src="assets/marquee-dark.svg" alt="React, Next.js, TypeScript, Tailwind CSS, Node.js, PostgreSQL, Supabase" width="100%">
+</picture>
+
+<br>
 
 <div align="center">
 
-<sub>
-<a href="https://artin-amiri.vercel.app"><strong>PORTFOLIO ↗</strong></a> &nbsp;·&nbsp;
-<a href="mailto:artin.amiri088@gmail.com"><strong>EMAIL ↗</strong></a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/artin-amiri-webdev"><strong>LINKEDIN ↗</strong></a> &nbsp;·&nbsp;
-<a href="https://t.me/artinO8"><strong>TELEGRAM ↗</strong></a> &nbsp;·&nbsp;
-<a href="https://www.reddit.com/user/ArTiN08/"><strong>REDDIT ↗</strong></a>
-</sub>
+<a href="https://artin-amiri.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-artin--amiri.vercel.app-3A5CFF?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="mailto:artin.amiri088@gmail.com"><img src="https://img.shields.io/badge/EMAIL-artin.amiri088%40gmail.com-121211?style=flat-square&logo=gmail&logoColor=3A5CFF" alt="Email"></a>
+<a href="https://www.linkedin.com/in/artin-amiri-webdev"><img src="https://img.shields.io/badge/LINKEDIN-artin--amiri--webdev-121211?style=flat-square&logo=linkedin&logoColor=3A5CFF" alt="LinkedIn"></a>
+<a href="https://t.me/artinO8"><img src="https://img.shields.io/badge/TELEGRAM-@artinO8-121211?style=flat-square&logo=telegram&logoColor=3A5CFF" alt="Telegram"></a>
+<a href="https://www.reddit.com/user/ArTiN08/"><img src="https://img.shields.io/badge/REDDIT-ArTiN08-121211?style=flat-square&logo=reddit&logoColor=3A5CFF" alt="Reddit"></a>
+<img src="https://komarev.com/ghpvc/?username=Artin990&style=flat-square&color=3A5CFF&label=VIEWS" alt="Profile views">
 
 </div>
 
@@ -26,28 +32,129 @@
   <img src="assets/section-work-dark.svg" alt="Selected Work" width="100%">
 </picture>
 
-| Project | Category | Stack | Live |
-| :--- | :--- | :--- | :--- |
-| **Porskad** | Survey Platform | React · TypeScript · Tailwind · Supabase | [porskad.vercel.app ↗](https://porskad.vercel.app) |
-| **FlowDeck PM** | Dashboard | Next.js · TypeScript · Tailwind · Supabase | [flowdeck-pm.vercel.app ↗](https://flowdeck-pm.vercel.app) |
-| **Rokad Platform** | EDU Platform | React · TypeScript · Zustand · REST API | [platform.rokadschool.ir ↗](https://platform.rokadschool.ir) |
-| **Moblshoi Shahrvand** | Local Service Website | Next.js Static Export · Technical SEO | [moblshoi-shahrvand.com ↗](https://moblshoi-shahrvand.com) |
-| **Moblshoi Soltani** | Local Service Website | Next.js Static Export · Local SEO | [moblshoi-soltani.com ↗](https://moblshoi-soltani.com) |
-| **seo-audit-skill** | Open Source | Claude Skill · Python | [github.com/Artin990/seo-audit-skill ↗](https://github.com/Artin990/seo-audit-skill) |
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://porskad.vercel.app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-porskad-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-porskad-light.svg">
+          <img src="assets/card-porskad-dark.svg" alt="Porskad — Survey Platform" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://flowdeck-pm.vercel.app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-flowdeck-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-flowdeck-light.svg">
+          <img src="assets/card-flowdeck-dark.svg" alt="FlowDeck PM — Dashboard" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://platform.rokadschool.ir">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-rokad-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-rokad-light.svg">
+          <img src="assets/card-rokad-dark.svg" alt="Rokad Platform — School ERP & LMS" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://moblshoi-shahrvand.com">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-shahrvand-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-shahrvand-light.svg">
+          <img src="assets/card-shahrvand-dark.svg" alt="Moblshoi Shahrvand — Local Service Website" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://moblshoi-soltani.com">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-soltani-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-soltani-light.svg">
+          <img src="assets/card-soltani-dark.svg" alt="Moblshoi Soltani — Local Service Website" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Artin990/seo-audit-skill">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-seo-skill-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-seo-skill-light.svg">
+          <img src="assets/card-seo-skill-dark.svg" alt="seo-audit-skill — Open Source" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
+<div align="center">
 <sub>Also shipped: Rokad College · Rokad Web · <a href="https://web-portfolio-bax4.vercel.app">Interactive Portfolio ↗</a> · <a href="https://artin-amiri.vercel.app">Full archive on artin-amiri.vercel.app ↗</a></sub>
+</div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-stack-light.svg">
+  <img src="assets/section-stack-dark.svg" alt="Tech Stack" width="100%">
+</picture>
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <sub><strong>FRONTEND</strong></sub><br><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,vite,html,css&theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,vite,html,css&theme=light">
+        <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,vite,html,css&theme=dark" alt="Frontend stack">
+      </picture>
+    </td>
+    <td align="center" width="50%">
+      <sub><strong>BACKEND</strong></sub><br><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,python,flask,django&theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,python,flask,django&theme=light">
+        <img src="https://skillicons.dev/icons?i=nodejs,express,python,flask,django&theme=dark" alt="Backend stack">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <sub><strong>DATABASE</strong></sub><br><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,supabase,mongo,mysql&theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,supabase,mongo,mysql&theme=light">
+        <img src="https://skillicons.dev/icons?i=postgres,supabase,mongo,mysql&theme=dark" alt="Database stack">
+      </picture>
+    </td>
+    <td align="center" width="50%">
+      <sub><strong>TOOLS &amp; OPS</strong></sub><br><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,docker,figma,vercel,linux,wordpress&theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,docker,figma,vercel,linux,wordpress&theme=light">
+        <img src="https://skillicons.dev/icons?i=git,github,docker,figma,vercel,linux,wordpress&theme=dark" alt="Tools and Ops">
+      </picture>
+    </td>
+  </tr>
+</table>
+</div>
 
 <br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-about-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/section-about-light.svg">
-  <img src="assets/section-about-dark.svg" alt="About and Approach" width="100%">
+  <img src="assets/section-about-dark.svg" alt="How I Work" width="100%">
 </picture>
-
-Web developer based in Mashhad, Iran, with software and hardware roots. I started experimenting with devices at age 5 and was troubleshooting phones by 7 — the same curiosity now drives me to ship production web applications end to end.
-
-<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/approach-dark.svg">
@@ -55,31 +162,11 @@ Web developer based in Mashhad, Iran, with software and hardware roots. I starte
   <img src="assets/approach-dark.svg" alt="Five-stage workflow: Understand, Plan, Build, Test, Deploy" width="100%">
 </picture>
 
-| Small commits | Boring tech | Handoff over hero |
-| :--- | :--- | :--- |
-| Feedback in small pieces beats feedback at the finish line. | Boring tools make interesting products. | The best build is the one your team maintains without me. |
-
-<br>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/section-stack-light.svg">
-  <img src="assets/section-stack-dark.svg" alt="Stack and Experience" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/experience-light.svg">
+  <img src="assets/experience-dark.svg" alt="Experience timeline" width="100%">
 </picture>
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Frontend** | React · Next.js · TypeScript · Tailwind CSS · Vite · HTML · CSS |
-| **Backend** | Node.js · Express · Python · Flask · Django |
-| **Database** | PostgreSQL · Supabase · MongoDB · MySQL |
-| **Tools** | Git · GitHub · Docker · Figma · Vercel · Linux · WordPress |
-
-<br>
-
-| Period | Role | Location | Focus |
-| :--- | :--- | :--- | :--- |
-| **2025 — Present** | **Software & Frontend Developer** | Mashhad · On-site / Remote | Next.js & React across 20+ projects; active focus on backend systems and database architecture. |
-| **2024 — 2025** | **Computer Hardware Specialist** | Mashhad · On-site | Hardware diagnostics, custom PC assembly, component upgrades, and IT system support. |
 
 <br>
 

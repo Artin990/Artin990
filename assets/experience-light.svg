@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="148" viewBox="0 0 1200 148" fill="none" role="img" aria-label="Experience timeline (light)">
+  <rect width="1200" height="148" fill="#aeaeac"/>
+  <line x1="40" y1="26" x2="40" y2="124" stroke="#888885" stroke-width="1.5"/>
+
+  <!-- item 1: present -->
+  <circle cx="40" cy="36" r="5" fill="#12b851"/>
+  <circle cx="40" cy="36" r="5" stroke="#12b851" stroke-width="1.2" fill="none">
+    <animate attributeName="r" values="5;12" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="66" y="40" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.06em" fill="#133dfb">2025 — PRESENT</text>
+  <text x="230" y="41" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="-0.02em" fill="#0d0d0d">Software &amp; Frontend Developer</text>
+  <text x="1160" y="40" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.05em" fill="#222220">MASHHAD &#183; ON-SITE / REMOTE</text>
+  <text x="230" y="61" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#222220">Next.js &amp; React across 20+ shipped projects; active focus on backend systems and database architecture.</text>
+
+  <line x1="66" y1="80" x2="1160" y2="80" stroke="#888885" stroke-width="1"/>
+
+  <!-- item 2 -->
+  <rect x="35" y="102" width="10" height="10" fill="#133dfb"/>
+  <text x="66" y="111" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.06em" fill="#222220">2024 — 2025</text>
+  <text x="230" y="112" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="-0.02em" fill="#0d0d0d">Computer Hardware Specialist</text>
+  <text x="1160" y="111" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.05em" fill="#222220">MASHHAD &#183; ON-SITE</text>
+  <text x="230" y="132" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#222220">Hardware diagnostics, custom PC assembly, component upgrades, and IT system support.</text>
+</svg>

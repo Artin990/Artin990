@@ -1,8 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="108" viewBox="0 0 1200 108" fill="none" role="img" aria-label="Contact Artin Amiri by email (light theme)">
-  <title>Email Artin Amiri</title>
-  <rect width="1200" height="108" fill="#133dfb"/>
-  <text x="40" y="48" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="500" letter-spacing="-0.03em" fill="#ffffff">Email me</text>
-  <text x="40" y="76" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.06em" fill="#ffffff" opacity="0.9">ARTIN.AMIRI088@GMAIL.COM &#183; FREELANCE &amp; FULL-TIME &#183; MASHHAD, IRAN (UTC+3:30)</text>
-  <rect x="1124" y="36" width="36" height="36" fill="#ffffff"/>
-  <path d="M1135 61 L1149 47 M1138 47 H1149 V58" stroke="#133dfb" stroke-width="1.8" fill="none" stroke-linecap="square"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="114" viewBox="0 0 1200 114" fill="none" role="img" aria-label="Email Artin Amiri (light)">
+  <defs>
+    <linearGradient id="fsheen-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="114" fill="#133dfb"/>
+  <rect x="-260" y="0" width="260" height="2" fill="url(#fsheen-light)">
+    <animate attributeName="x" values="-260;1200" dur="3.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- crisp mail icon -->
+  <g transform="translate(40 36)" stroke="#ffffff" stroke-width="2" fill="none">
+    <rect x="0" y="4" width="38" height="28"/>
+    <polyline points="0,6 19,21 38,6"/>
+  </g>
+
+  <text x="98" y="54" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="500" letter-spacing="-0.03em" fill="#ffffff">Email me</text>
+  <circle cx="102" cy="77" r="3.5" fill="#86efac">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="114" y="81" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.06em" fill="#ffffff" opacity="0.92">ARTIN.AMIRI088@GMAIL.COM &#183; FREELANCE &amp; FULL-TIME &#183; UTC+3:30</text>
+
+  <rect x="1122" y="38" width="38" height="38" fill="#ffffff"/>
+  <g stroke="#133dfb" stroke-width="2" fill="none" stroke-linecap="square">
+    <animateTransform attributeName="transform" type="translate" values="0 0;2.5 -2.5;0 0" dur="1.7s" repeatCount="indefinite"/>
+    <path d="M1134 64 L1148 50 M1137 50 H1148 V61"/>
+  </g>
 </svg>
