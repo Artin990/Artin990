@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" fill="none" role="img" aria-label="STACK &amp; EXPERIENCE section header (dark theme)">
+  <title>STACK &amp; EXPERIENCE</title>
+  <rect width="1200" height="52" fill="#0b0b0b"/>
+  <rect x="20" y="23" width="6" height="6" fill="#3a5cff"/>
+  <text x="36" y="31" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" letter-spacing="0.06em" fill="#ecece8">STACK &amp; EXPERIENCE</text>
+  <text x="1180" y="30" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.06em" fill="#8f8f8b">FRONTEND &#183; BACKEND &#183; DATA &#183; TOOLS</text>
+  <line x1="0" y1="51.5" x2="1200" y2="51.5" stroke="#2a2b29" stroke-width="1"/>
+</svg>

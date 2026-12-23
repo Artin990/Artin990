@@ -1,213 +1,143 @@
+<a href="https://artin-amiri.vercel.app">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-dark.svg" alt="Artin Amiri — Web Developer, Mashhad, Iran" width="100%">
+</picture>
+</a>
+
 <div align="center">
 
-<img src="assets/banner.svg" alt="Artin Amiri — Web Developer" width="100%" />
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&height=45&lines=%E2%96%9A+artin.dev;Hi%2C+I'm+Artin+Amiri;Web+Developer+%C2%B7+Mashhad%2C+Iran;I+build+websites%2C+web+apps+and+APIs;end+to+end." alt="Typing intro" />
-
-<br><br>
-
-<a href="https://artin-amiri.vercel.app"><img src="https://img.shields.io/badge/Portfolio-artin--amiri.vercel.app-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-<a href="mailto:artin.amiri088@gmail.com"><img src="https://img.shields.io/badge/Email-artin.amiri088%40gmail.com-EF4444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://www.linkedin.com/in/artin-amiri-webdev"><img src="https://img.shields.io/badge/LinkedIn-artin--amiri--webdev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://t.me/artinO8"><img src="https://img.shields.io/badge/Telegram-@artinO8-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=Artin990&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS" alt="Profile views">
+<sub>
+<a href="https://artin-amiri.vercel.app"><strong>PORTFOLIO ↗</strong></a> &nbsp;·&nbsp;
+<a href="mailto:artin.amiri088@gmail.com"><strong>EMAIL ↗</strong></a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/artin-amiri-webdev"><strong>LINKEDIN ↗</strong></a> &nbsp;·&nbsp;
+<a href="https://t.me/artinO8"><strong>TELEGRAM ↗</strong></a> &nbsp;·&nbsp;
+<a href="https://www.reddit.com/user/ArTiN08/"><strong>REDDIT ↗</strong></a>
+</sub>
 
 </div>
 
 <br>
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-work-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-work-light.svg">
+  <img src="assets/section-work-dark.svg" alt="Selected Work" width="100%">
+</picture>
+
+| Project | Category | Stack | Live |
+| :--- | :--- | :--- | :--- |
+| **Porskad** | Survey Platform | React · TypeScript · Tailwind · Supabase | [porskad.vercel.app ↗](https://porskad.vercel.app) |
+| **FlowDeck PM** | Dashboard | Next.js · TypeScript · Tailwind · Supabase | [flowdeck-pm.vercel.app ↗](https://flowdeck-pm.vercel.app) |
+| **Rokad Platform** | EDU Platform | React · TypeScript · Zustand · REST API | [platform.rokadschool.ir ↗](https://platform.rokadschool.ir) |
+| **Moblshoi Shahrvand** | Local Service Website | Next.js Static Export · Technical SEO | [moblshoi-shahrvand.com ↗](https://moblshoi-shahrvand.com) |
+| **Moblshoi Soltani** | Local Service Website | Next.js Static Export · Local SEO | [moblshoi-soltani.com ↗](https://moblshoi-soltani.com) |
+| **seo-audit-skill** | Open Source | Claude Skill · Python | [github.com/Artin990/seo-audit-skill ↗](https://github.com/Artin990/seo-audit-skill) |
+
+<sub>Also shipped: Rokad College · Rokad Web · <a href="https://web-portfolio-bax4.vercel.app">Interactive Portfolio ↗</a> · <a href="https://artin-amiri.vercel.app">Full archive on artin-amiri.vercel.app ↗</a></sub>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-about-light.svg">
+  <img src="assets/section-about-dark.svg" alt="About and Approach" width="100%">
+</picture>
+
+Web developer based in Mashhad, Iran, with software and hardware roots. I started experimenting with devices at age 5 and was troubleshooting phones by 7 — the same curiosity now drives me to ship production web applications end to end.
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/approach-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/approach-light.svg">
+  <img src="assets/approach-dark.svg" alt="Five-stage workflow: Understand, Plan, Build, Test, Deploy" width="100%">
+</picture>
+
+| Small commits | Boring tech | Handoff over hero |
+| :--- | :--- | :--- |
+| Feedback in small pieces beats feedback at the finish line. | Boring tools make interesting products. | The best build is the one your team maintains without me. |
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-stack-light.svg">
+  <img src="assets/section-stack-dark.svg" alt="Stack and Experience" width="100%">
+</picture>
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Frontend** | React · Next.js · TypeScript · Tailwind CSS · Vite · HTML · CSS |
+| **Backend** | Node.js · Express · Python · Flask · Django |
+| **Database** | PostgreSQL · Supabase · MongoDB · MySQL |
+| **Tools** | Git · GitHub · Docker · Figma · Vercel · Linux · WordPress |
+
+<br>
+
+| Period | Role | Location | Focus |
+| :--- | :--- | :--- | :--- |
+| **2025 — Present** | **Software & Frontend Developer** | Mashhad · On-site / Remote | Next.js & React across 20+ projects; active focus on backend systems and database architecture. |
+| **2024 — 2025** | **Computer Hardware Specialist** | Mashhad · On-site | Hardware diagnostics, custom PC assembly, component upgrades, and IT system support. |
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-activity-light.svg">
+  <img src="assets/section-activity-dark.svg" alt="GitHub Activity" width="100%">
+</picture>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Artin990/Artin990/output/snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Artin990/Artin990/output/snake.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Artin990/Artin990/output/snake.svg" width="100%">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Artin990/Artin990/output/snake-dark.svg" width="100%">
 </picture>
+
+<br>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Artin990&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0B0B0B&title_color=ECECE8&icon_color=3A5CFF&text_color=8F8F8B&border_radius=0">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Artin990&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=B9B9B9&title_color=0D0D0D&icon_color=133DFB&text_color=242424&border_radius=0">
+  <img src="https://github-readme-stats.vercel.app/api?username=Artin990&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0B0B0B&title_color=ECECE8&icon_color=3A5CFF&text_color=8F8F8B&border_radius=0" alt="GitHub stats" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Artin990&layout=compact&langs_count=8&hide_border=true&bg_color=0B0B0B&title_color=ECECE8&text_color=8F8F8B&border_radius=0">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Artin990&layout=compact&langs_count=8&hide_border=true&bg_color=B9B9B9&title_color=0D0D0D&text_color=242424&border_radius=0">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Artin990&layout=compact&langs_count=8&hide_border=true&bg_color=0B0B0B&title_color=ECECE8&text_color=8F8F8B&border_radius=0" alt="Top languages" width="49%">
+</picture>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Artin990&hide_border=true&background=0B0B0B&border_radius=0&ring=3A5CFF&fire=3A5CFF&currStreakNum=ECECE8&currStreakLabel=8F8F8B&sideNums=ECECE8&sideLabels=8F8F8B&dates=8F8F8B&stroke=2A2B29">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Artin990&hide_border=true&background=B9B9B9&border_radius=0&ring=133DFB&fire=133DFB&currStreakNum=0D0D0D&currStreakLabel=242424&sideNums=0D0D0D&sideLabels=242424&dates=242424&stroke=8C8C8A">
+  <img src="https://streak-stats.demolab.com?user=Artin990&hide_border=true&background=0B0B0B&border_radius=0&ring=3A5CFF&fire=3A5CFF&currStreakNum=ECECE8&currStreakLabel=8F8F8B&sideNums=ECECE8&sideLabels=8F8F8B&dates=8F8F8B&stroke=2A2B29" alt="GitHub streak" width="58%">
+</picture>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Artin990&bg_color=0B0B0B&color=ECECE8&line=3A5CFF&point=ECECE8&area=true&area_color=3A5CFF&hide_border=true&radius=0&custom_title=Contribution%20Graph">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Artin990&bg_color=B9B9B9&color=0D0D0D&line=133DFB&point=0D0D0D&area=true&area_color=133DFB&hide_border=true&radius=0&custom_title=Contribution%20Graph">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Artin990&bg_color=0B0B0B&color=ECECE8&line=3A5CFF&point=ECECE8&area=true&area_color=3A5CFF&hide_border=true&radius=0&custom_title=Contribution%20Graph" alt="Contribution graph" width="100%">
+</picture>
+
 </div>
 
 <br>
 
----
-
-## `// about.ts`
-
-```ts
-export const artin = {
-  role:     "Web Developer",
-  based:    "Mashhad, Iran · On-site / Remote",
-  building: ["websites", "web apps", "dashboards", "APIs"],
-  stack:    ["TypeScript", "React", "Next.js", "Node", "Postgres"],
-  learning: ["backend systems", "database architecture"],
-  roots:    "software + hardware",
-  principles: {
-    interfaces:      "clean",
-    structure:       "solid",
-    performance:     "reliable",
-    maintainability: "long-term",
-  },
-  since:  2024,
-  status: "OPEN FOR WORK",
-} as const;
-```
-
-Web developer with software and hardware roots. I started experimenting with devices at age 5 and was troubleshooting phones by 7 — the same curiosity now drives me to ship production web applications and learn something new every single day.
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><b>20+</b><br><sub>projects shipped</sub></td>
-    <td align="center" width="25%"><b>2+</b><br><sub>years in the field</sub></td>
-    <td align="center" width="25%"><b>2</b><br><sub>workplaces</sub></td>
-    <td align="center" width="25%"><b>7</b><br><sub>live case studies</sub></td>
-  </tr>
-</table>
-
----
-
-## `// stack.json`
+<a href="mailto:artin.amiri088@gmail.com">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <img src="assets/footer-dark.svg" alt="Email Artin Amiri" width="100%">
+</picture>
+</a>
 
 <div align="center">
-<table>
-<tr>
-<td align="center"><b>FRONTEND</b><br><img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,vite,html,css&theme=dark" alt="Frontend"></td>
-<td align="center"><b>BACKEND</b><br><img src="https://skillicons.dev/icons?i=nodejs,express,python,flask,django&theme=dark" alt="Backend"></td>
-</tr>
-<tr>
-<td align="center"><b>DATABASE</b><br><img src="https://skillicons.dev/icons?i=postgres,mongo,mysql,supabase&theme=dark" alt="Database"></td>
-<td align="center"><b>TOOLS</b><br><img src="https://skillicons.dev/icons?i=git,github,docker,figma,vercel,linux,wordpress&theme=dark" alt="Tools"></td>
-</tr>
-</table>
-</div>
-
----
-
-## `// experience.md`
-
-| | | | |
-|---|---|---|---|
-| **2025 — Present** | **Software & Frontend Developer** | *Mashhad · On-site / Remote* | |
-| | Web development with Next.js & React across 20+ projects, with an active focus on backend and databases. | `Next.js` `TypeScript` `React` `Backend` `Databases` | |
-| **2024 — 2025** | **Computer Hardware Specialist** | *Mashhad · On-site* | |
-| | Hardware diagnostics, custom PC assembly, component upgrades, and IT system support. | `Diagnostics` `PC Assembly` `IT Support` | |
-
----
-
-## `// featured-projects`
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-###### **Porskad** · Survey Platform
-Interactive survey, form & quiz platform with real-time response breakdown and branched logic.
-
-`React` `TypeScript` `Tailwind` `Supabase`
-
-**[porskad.vercel.app →](https://porskad.vercel.app)**
-
-</td>
-<td width="50%" valign="top">
-
-###### **FlowDeck PM** · Dashboard
-Engineering project management platform with real-time backlog, sprint tracking and metrics.
-
-`Next.js` `TypeScript` `Tailwind`
-
-**[flowdeck-pm.vercel.app →](https://flowdeck-pm.vercel.app)**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-###### **Rokad Platform** · School ERP & LMS
-Multi-tenant SaaS for student grading, scheduling and attendance.
-
-`React` `TypeScript` `REST API`
-
-**[platform.rokadschool.ir →](https://platform.rokadschool.ir)**
-
-</td>
-<td width="50%" valign="top">
-
-###### **seo-audit-skill** · Open Source
-A Claude Skill for auditing and fixing WordPress / Elementor (Rank Math) SEO.
-
-`Claude Skill` `Python`
-
-**[github.com/Artin990/seo-audit-skill →](https://github.com/Artin990/seo-audit-skill)**
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<sub>Also shipped: Rokad College · Rokad Web · Site Analytics · Interactive Portfolio</sub>
-
-**[🔍 View all projects on artin.dev →](https://artin-amiri.vercel.app/projects)**
-
-</div>
-
----
-
-## `// how-i-work.sh`
-
-```text
-$ ci run portfolio.yml                          →  ALL STAGES PASSED
-
-  01 understand   discovery: users, goals, questions that don't fit a brief   [1–3d]
-  02 plan         sitemap, structure, tech choices, milestone breakdown       [2–5d]
-  03 build        weekly demos, small commits, staging on day one             [1–6w]
-  04 test         real devices, real networks, Lighthouse budgets, QA list     [2–5d]
-  05 deploy       DNS, SSL, env vars, monitoring, written handoff doc         [1–2d]
-
-✓ success · 5 stages · exit 0
-```
-
-<div align="center">
-
-| | | |
-|---|---|---|
-| **Small commits** | **Boring tech** | **Handoff over hero** |
-| Feedback in small pieces beats feedback at the finish line. | Boring tools make interesting products. | The best build is the one your team maintains without me. |
-
-</div>
-
----
-
-## `// github-stats`
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Artin990&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F472B6&text_color=C9D1D9&rank_icon=github&border_radius=12" alt="GitHub stats" width="49%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Artin990&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&border_radius=12" alt="Top languages" width="49%">
-
-<img src="https://streak-stats.demolab.com?user=Artin990&hide_border=true&background=0D1117&border_radius=12&ring=38BDF8&fire=F472B6&currStreakNum=C9D1D9&currStreakLabel=38BDF8&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E" alt="GitHub streak" width="60%">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Artin990&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies" width="95%">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Artin990&bg_color=0D1117&color=C9D1D9&line=38BDF8&point=F472B6&area=true&hide_border=true&custom_title=Artin's%20Contribution%20Graph" width="95%" alt="Activity graph">
-
-</div>
-
----
-
-<div align="center">
-
-### 📬 Let's build something
-
-Open for freelance projects and full-time roles · Mashhad, Iran (UTC+3:30)
-
-<a href="https://github.com/Artin990"><img src="https://img.shields.io/badge/GitHub-Artin990-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://www.reddit.com/user/ArTiN08/"><img src="https://img.shields.io/badge/Reddit-ArTiN08-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"></a>
-<a href="https://artin-amiri.vercel.app"><img src="https://img.shields.io/badge/artin.dev-visit-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Website"></a>
-
-<br>
-
-<sub><code>// responsive by design · maintained by hand · no page builders</code></sub>
-
+<sub>Responsive by design · maintained by hand · matched to artin.dev</sub>
 </div>

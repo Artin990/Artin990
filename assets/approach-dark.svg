@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="148" viewBox="0 0 1200 148" fill="none" role="img" aria-label="Five-stage delivery process: Understand, Plan, Build, Test, Deploy (dark theme)">
+  <title>Delivery process — 5 stages</title>
+  <rect width="1200" height="148" fill="#121211"/>
+  <rect x="20" y="0" width="24" height="2" fill="#ecece8"/>
+    <text x="20" y="38" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.05em" fill="#8f8f8b">1–3D</text>
+    <text x="20" y="68" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="-0.025em" fill="#ecece8">Understand</text>
+    <text x="20" y="96" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8f8f8b">Users, goals and questions</text>
+    <text x="20" y="114" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8f8f8b">that don't fit a brief.</text>
+  <line x1="240" y1="20" x2="240" y2="128" stroke="#2a2b29" stroke-width="1"/><rect x="260" y="0" width="24" height="2" fill="#ecece8"/>
+    <text x="260" y="38" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.05em" fill="#8f8f8b">2–5D</text>
+    <text x="260" y="68" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="-0.025em" fill="#ecece8">Plan</text>
+    <text x="260" y="96" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8f8f8b">Sitemap, structure, stack</text>
+    <text x="260" y="114" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8f8f8b">choices and milestones.</text>
+  <line x1="480" y1="20" x2="480" y2="128" stroke="#2a2b29" stroke-width="1"/><rect x="500" y="0" width="200" height="2" fill="#3a5cff"/>
+    <text x="500" y="38" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.05em" fill="#8f8f8b">1–6W</text>
+    <text x="500" y="68" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="-0.025em" fill="#ecece8">Build</text>
+    <text x="500" y="96" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8f8f8b">Weekly demos, small commits,</text>
+    <text x="500" y="114" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8f8f8b">staging live on day one.</text>
+  <line x1="720" y1="20" x2="720" y2="128" stroke="#2a2b29" stroke-width="1"/><rect x="740" y="0" width="24" height="2" fill="#ecece8"/>
+    <text x="740" y="38" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.05em" fill="#8f8f8b">2–5D</text>
+    <text x="740" y="68" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="-0.025em" fill="#ecece8">Test</text>
+    <text x="740" y="96" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8f8f8b">Real devices, slow networks,</text>
+    <text x="740" y="114" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8f8f8b">Lighthouse budgets and QA.</text>
+  <line x1="960" y1="20" x2="960" y2="128" stroke="#2a2b29" stroke-width="1"/><rect x="980" y="0" width="24" height="2" fill="#ecece8"/>
+    <text x="980" y="38" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.05em" fill="#8f8f8b">1–2D</text>
+    <text x="980" y="68" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="-0.025em" fill="#ecece8">Deploy</text>
+    <text x="980" y="96" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8f8f8b">DNS, SSL, env vars, alerts</text>
+    <text x="980" y="114" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8f8f8b">and written handoff doc.</text>
+  <line x1="0" y1="147.5" x2="1200" y2="147.5" stroke="#2a2b29" stroke-width="1"/>
+</svg>

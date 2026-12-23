@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" fill="none" role="img" aria-label="Artin Amiri — Web Developer portfolio header (dark theme)">
+  <title>Artin Amiri — Web Developer</title>
+  <defs>
+    <pattern id="dotGrid-dark" width="40" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="20" cy="13" r="1" fill="#232422"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="420" fill="#0b0b0b"/>
+  <rect x="0" y="68" width="1200" height="288" fill="url(#dotGrid-dark)" aria-hidden="true"/>
+
+  <!-- 4-column editorial header bar (matching artin.dev) -->
+  <g font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.06em">
+    <!-- col 1 -->
+    <text x="40" y="34" fill="#ecece8">ARTIN AMIRI</text>
+    <text x="40" y="51" fill="#8f8f8b">WEB DEVELOPER</text>
+
+    <!-- col 2 -->
+    <circle cx="324" cy="30" r="3.5" fill="#12b851">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="336" y="34" fill="#ecece8">AVAILABLE WORLDWIDE</text>
+    <text x="320" y="51" fill="#8f8f8b">MASHHAD, IRAN &#183; UTC+3:30</text>
+
+    <!-- col 3 -->
+    <text x="640" y="34" fill="#8f8f8b">SELECTED WORK</text>
+    <text x="640" y="51" fill="#ecece8">NEXT.JS &#183; REACT &#183; TS &#183; POSTGRES</text>
+
+    <!-- col 4 -->
+    <text x="1160" y="34" text-anchor="end" fill="#8f8f8b">PORTFOLIO &#169;2026</text>
+    <text x="1160" y="51" text-anchor="end" fill="#ecece8">LIGHTS OFF</text>
+  </g>
+
+  <!-- giant background display wordmark spanning full width -->
+  <text x="600" y="266" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="196" font-weight="500" letter-spacing="-0.055em" fill="#222321" aria-hidden="true">ARTIN AMIRI</text>
+
+  <!-- viewfinder center plate -->
+  <rect x="330" y="96" width="540" height="224" fill="#121211"/>
+
+  <!-- signature L-shaped viewfinder corner brackets -->
+  <g stroke="#ecece8" stroke-width="1.5" fill="none" stroke-linecap="square">
+    <path d="M330 112 V96 H346"/>
+    <path d="M854 96 H870 V112"/>
+    <path d="M330 304 V320 H346"/>
+    <path d="M854 320 H870 V304"/>
+  </g>
+
+  <!-- viewfinder metadata -->
+  <g font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.06em" fill="#8f8f8b">
+    <text x="350" y="120">F 001 / 008</text>
+    <text x="850" y="120" text-anchor="end">INDEX &#183; ARTIN990</text>
+    <text x="350" y="302">SINCE 2024</text>
+    <text x="850" y="302" text-anchor="end">SOFTWARE + HARDWARE</text>
+  </g>
+
+  <!-- hero focal copy inside viewfinder -->
+  <text x="600" y="198" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="56" font-weight="500" letter-spacing="-0.035em" fill="#ecece8">Artin Amiri</text>
+  <text x="600" y="232" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#8f8f8b">Websites, web apps, dashboards and APIs — end to end.</text>
+  <text x="600" y="256" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.05em" fill="#ecece8">CLEAN INTERFACES &#183; SOLID STRUCTURE &#183; MAINTAINABLE CODE</text>
+
+  <!-- bottom index strip rule -->
+  <line x1="0" y1="356" x2="1200" y2="356" stroke="#2a2b29" stroke-width="1"/>
+
+  <!-- bottom-left tabular summary -->
+  <g font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.05em">
+    <text x="40" y="384" fill="#ecece8">20+</text>
+    <text x="40" y="402" fill="#8f8f8b">PROJECTS SHIPPED</text>
+
+    <text x="230" y="384" fill="#ecece8">2+</text>
+    <text x="230" y="402" fill="#8f8f8b">YEARS IN FIELD</text>
+
+    <text x="415" y="384" fill="#ecece8">08</text>
+    <text x="415" y="402" fill="#8f8f8b">PORTFOLIO ENTRIES</text>
+
+    <text x="625" y="384" fill="#ecece8">02</text>
+    <text x="625" y="402" fill="#8f8f8b">WORKPLACES</text>
+  </g>
+
+  <!-- signature electric cobalt CTA bar -->
+  <rect x="864" y="356" width="336" height="64" fill="#3a5cff"/>
+  <text x="888" y="385" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="-0.02em" fill="#ffffff">View portfolio</text>
+  <text x="888" y="404" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.05em" fill="#ffffff" opacity="0.88">ARTIN-AMIRI.VERCEL.APP</text>
+
+  <!-- square white arrow tile -->
+  <rect x="1132" y="374" width="28" height="28" fill="#ffffff"/>
+  <path d="M1141 393 L1151 383 M1143 383 H1151 V391" stroke="#3a5cff" stroke-width="1.6" fill="none" stroke-linecap="square"/>
+</svg>
