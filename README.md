@@ -182,37 +182,31 @@
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/Artin990/Artin990/output/snake-dark.svg" width="100%">
 </picture>
 
-<br>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Artin990&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0B0B0B&title_color=ECECE8&icon_color=3A5CFF&text_color=8F8F8B&border_radius=0">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Artin990&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=B9B9B9&title_color=0D0D0D&icon_color=133DFB&text_color=242424&border_radius=0">
+        <img src="https://github-readme-stats.vercel.app/api?username=Artin990&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0B0B0B&title_color=ECECE8&icon_color=3A5CFF&text_color=8F8F8B&border_radius=0" alt="GitHub stats" width="100%">
+      </picture>
+    </td>
+    <td align="center" width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Artin990&layout=compact&langs_count=8&hide_border=true&bg_color=0B0B0B&title_color=ECECE8&text_color=8F8F8B&border_radius=0">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Artin990&layout=compact&langs_count=8&hide_border=true&bg_color=B9B9B9&title_color=0D0D0D&text_color=242424&border_radius=0">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Artin990&layout=compact&langs_count=8&hide_border=true&bg_color=0B0B0B&title_color=ECECE8&text_color=8F8F8B&border_radius=0" alt="Top languages" width="100%">
+      </picture>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Artin990&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0B0B0B&title_color=ECECE8&icon_color=3A5CFF&text_color=8F8F8B&border_radius=0">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Artin990&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=B9B9B9&title_color=0D0D0D&icon_color=133DFB&text_color=242424&border_radius=0">
-  <img src="https://github-readme-stats.vercel.app/api?username=Artin990&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0B0B0B&title_color=ECECE8&icon_color=3A5CFF&text_color=8F8F8B&border_radius=0" alt="GitHub stats" width="49%">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Artin990&layout=compact&langs_count=8&hide_border=true&bg_color=0B0B0B&title_color=ECECE8&text_color=8F8F8B&border_radius=0">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Artin990&layout=compact&langs_count=8&hide_border=true&bg_color=B9B9B9&title_color=0D0D0D&text_color=242424&border_radius=0">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Artin990&layout=compact&langs_count=8&hide_border=true&bg_color=0B0B0B&title_color=ECECE8&text_color=8F8F8B&border_radius=0" alt="Top languages" width="49%">
-</picture>
-
-<br>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Artin990&hide_border=true&background=0B0B0B&border_radius=0&ring=3A5CFF&fire=3A5CFF&currStreakNum=ECECE8&currStreakLabel=8F8F8B&sideNums=ECECE8&sideLabels=8F8F8B&dates=8F8F8B&stroke=2A2B29">
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Artin990&hide_border=true&background=B9B9B9&border_radius=0&ring=133DFB&fire=133DFB&currStreakNum=0D0D0D&currStreakLabel=242424&sideNums=0D0D0D&sideLabels=242424&dates=242424&stroke=8C8C8A">
-  <img src="https://streak-stats.demolab.com?user=Artin990&hide_border=true&background=0B0B0B&border_radius=0&ring=3A5CFF&fire=3A5CFF&currStreakNum=ECECE8&currStreakLabel=8F8F8B&sideNums=ECECE8&sideLabels=8F8F8B&dates=8F8F8B&stroke=2A2B29" alt="GitHub streak" width="58%">
+  <img src="https://streak-stats.demolab.com?user=Artin990&hide_border=true&background=0B0B0B&border_radius=0&ring=3A5CFF&fire=3A5CFF&currStreakNum=ECECE8&currStreakLabel=8F8F8B&sideNums=ECECE8&sideLabels=8F8F8B&dates=8F8F8B&stroke=2A2B29" alt="GitHub streak" width="60%">
 </picture>
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Artin990&bg_color=0B0B0B&color=ECECE8&line=3A5CFF&point=ECECE8&area=true&area_color=3A5CFF&hide_border=true&radius=0&custom_title=Contribution%20Graph">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Artin990&bg_color=B9B9B9&color=0D0D0D&line=133DFB&point=0D0D0D&area=true&area_color=133DFB&hide_border=true&radius=0&custom_title=Contribution%20Graph">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Artin990&bg_color=0B0B0B&color=ECECE8&line=3A5CFF&point=ECECE8&area=true&area_color=3A5CFF&hide_border=true&radius=0&custom_title=Contribution%20Graph" alt="Contribution graph" width="100%">
-</picture>
-
 </div>
 
 <br>
